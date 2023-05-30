@@ -1,0 +1,1 @@
+<p align="center"><sup>Age of Pirates — by BaltazarGreat<br /><a href="https://www.ageofempires.com/mods/details/42687?_=1685449495">Subscribe</a> • <a href="https://forums.ageofempires.com/t/pirates-of-the-caribbean/212260">Discuss</a></sup></p>
